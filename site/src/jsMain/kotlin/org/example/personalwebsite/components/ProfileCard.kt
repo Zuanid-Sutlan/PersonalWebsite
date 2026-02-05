@@ -33,7 +33,7 @@ fun ProfileCard(colorMode: ColorMode) {
                 else Res.Dimens.MAX_CARD_WIDTH.px
             )
             .thenIf(
-                condition = breakpoint > Breakpoint.MD,
+                condition = breakpoint <= Breakpoint.MD,
                 other = Modifier.height(Res.Dimens.MAX_CARD_HEIGHT.px)
             )
             .boxShadow(
